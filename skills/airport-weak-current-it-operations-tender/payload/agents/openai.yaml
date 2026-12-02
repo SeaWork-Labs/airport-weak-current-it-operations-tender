@@ -1,0 +1,23 @@
+version: 1.0.0
+display_name: 机场弱电信息系统运维招投标商机搜索
+display_name_en: Airport ELV and IT Operations Tender Search
+short_description: 机场弱电信息系统运维商机查询与原文核验
+description: 查询机场弱电及信息系统运维招投标线索，区分运维服务、综合包、建设及设备采购，按需核验公告原文。
+default_prompt: 使用 $airport-weak-current-it-operations-tender 查询机场弱电信息系统运维招投标商机，并说明来源和待核验事项。
+examples_zh:
+- 查询近30天机场弱电信息系统运维招投标商机，先展示第一页并说明待核验事项。
+- 核验我提供的机场弱电系统运维公告，整理服务范围、人员、响应要求、期限及资格。
+- 分析机场弱电与信息系统运维招中标情况，说明样本覆盖和金额口径。
+examples_en:
+- Find airport low-voltage and information system maintenance tenders in the past
+  30 days, starting with page one and noting unverified items.
+- Review my airport low-voltage maintenance notice for service scope, staffing, response
+  requirements, duration and eligibility.
+- Analyze airport low-voltage and IT operations tenders and awards, explaining sample
+  coverage and amount definitions.
+interface:
+  display_name: 机场弱电信息系统运维招投标商机搜索
+  short_description: 机场弱电信息系统运维商机查询与原文核验
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: 使用 $airport-weak-current-it-operations-tender 查询机场弱电信息系统运维招投标商机，并说明来源和待核验事项。
